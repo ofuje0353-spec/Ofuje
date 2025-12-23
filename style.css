@@ -1,0 +1,27 @@
+body {
+  background:#000;
+  color:#00ff66;
+  font-family:Consolas, monospace;
+  padding:20px;
+}
+
+input, select, button {
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  background:#050505;
+  border:1px solid #00ff66;
+  color:#00ff66;
+}
+
+button:hover {
+  background:#00ff66;
+  color:#000;
+  cursor:pointer;
+}
+
+.question {
+  border:1px solid #00ff66;
+  padding:15px;
+  margin-bottom:10px;
+}

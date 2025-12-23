@@ -1,0 +1,2 @@
+// config.js
+export const OPENAI_API_KEY = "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";

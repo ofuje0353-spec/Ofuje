@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CBT Exam</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="timer">Time: 10:00</h2>
+
+<select id="bloom">
+  <option value="remember">Remember</option>
+  <option value="understand">Understand</option>
+  <option value="apply">Apply</option>
+  <option value="analyze">Analyze</option>
+  <option value="evaluate">Evaluate</option>
+</select>
+
+<button onclick="startExam()">Start Exam</button>
+
+<div id="questions"></div>
+
+<button onclick="submitExam()">Submit Exam</button>
+
+<script type="module" src="exam.js"></script>
+</body>
+</html>
